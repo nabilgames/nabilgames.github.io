@@ -1,9 +1,15 @@
 html {
-    background-image: none !important;
-    background-color: #080809 !important;
-    color: #ffffff;
-    text-align: center;
-    overflow: hidden;
+background-image: url("image.jpg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+  background-color: #141414;
+  color: white;
+  font-family: sans-serif;
+  text-align: center;
+  margin: 0;
+  padding: 0;
 }
 
 body {
