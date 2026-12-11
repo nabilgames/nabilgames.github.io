@@ -28,16 +28,15 @@ if (!isPS4) {
         script.onerror = onScriptError;
         document.head.appendChild(script);
     }
-    else if (fwNum >= 7.00 && fwNum <= 9.60) {
+    else if (fwNum >= 7.00 && fwNum <= 8.52) {
         var script = document.createElement('script');
         script.type = 'module';
         script.src = "700/alert.js";
         script.onerror = onScriptError;
         document.head.appendChild(script);
     }
-    else if (fwNum >= 10.00 && fwNum <= 14.02) {
+    else if (fwNum >= 9.00 && fwNum <= 14.02) {
         var script = document.createElement('script');
-        script.type = 'module';
         script.src = "wobkot/main.js";
         script.onerror = onScriptError;
         document.head.appendChild(script);
