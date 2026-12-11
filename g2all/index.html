@@ -1,7 +1,6 @@
 <!DOCTYPE html>
-<html lang="fr">
+<html>
 <head>
-<meta charset="UTF-8">
 <title>FLASH ET INSTALLATION DE JEUX VIDEO NABIL GAMES</title>
 <link rel="stylesheet" href="../style.css">
 </head>
@@ -14,7 +13,7 @@ var fwVersion = isPS4 ? match[1] : "Unknown";
 var fwNum = parseFloat(fwVersion);
 
 function onScriptError() {
-    msgs.innerHTML = "Content not Found! - Check repository files...";
+    msgs.innerHTML = "Content not Found! - Clear Browser Data and Re-Install Cache ...";
 }
 
 if (!isPS4) {
@@ -22,36 +21,47 @@ if (!isPS4) {
         msgs.innerHTML = "Only for PS4 with Firmware 5.05 and 7.00 to 14.02";
     });
 } else {
-    if (fwNum == 5.05 || fwNum == 5.07) {
-        var script = document.createElement('script');
-        script.src = "505/exploit.js";
-        script.onerror = onScriptError;
-        document.head.appendChild(script);
-    }
-    else if (fwNum >= 7.00 && fwNum <= 8.52) {
-        var script = document.createElement('script');
-        script.type = 'module';
-        script.src = "700/alert.js";
-        script.onerror = onScriptError;
-        document.head.appendChild(script);
-    }
-    else if (fwNum >= 9.00 && fwNum <= 14.02) {
-        var script = document.createElement('script');
-        script.src = "wobkot/main.js";
-        script.onerror = onScriptError;
-        document.head.appendChild(script);
-    }
-    else {
-        document.addEventListener("DOMContentLoaded", () => {
-            msgs.innerHTML = 'Unsupported Firmware: <span style="color: red;">' + fwVersion + '</span>';
-        });
+    if (window.applicationCache.status == '0') {
+        if (fwNum == 5.05 || fwNum == 5.07) {
+            window.location.replace("cache505.html");
+        } else if (fwNum >= 7.00 && fwNum <= 8.52) {
+            window.location.replace("cache700.html");
+        } else if (fwNum >= 9.00 && fwNum <= 14.02) {
+            window.location.replace("cachewobkot.html");
+        } else {
+            document.addEventListener("DOMContentLoaded", () => {
+                msgs.innerHTML = 'Unsupported Firmware: <span style="color: red;">' + fwVersion + '</span>';
+            });
+        }
+    } else {
+        if (fwNum == 5.05 || fwNum == 5.07) {
+            var script = document.createElement('script');
+            script.src = "505/exploit.js";
+            script.onerror = onScriptError;
+            document.head.appendChild(script);
+        }
+        else if (fwNum >= 7.00 && fwNum <= 8.52) {
+            var script = document.createElement('script');
+            script.type = 'module';
+            script.src = "700/alert.js";
+            script.onerror = onScriptError;
+            document.head.appendChild(script);
+        }
+        else if (fwNum >= 9.00 && fwNum <= 14.02) {
+            var script = document.createElement('script');
+            script.src = "wobkot/main.js";
+            script.onerror = onScriptError;
+            document.head.appendChild(script);
+        }
     }
 }
 </script>
 <h1>FLASH ET INSTALLATION DE JEUX VIDEO NABIL GAMES</h1>
 <hr>
 <br>
-<h1 id="msgs" style="font-size: 30px; margin-top: 77px; margin-bottom: 455px;">Loading GoldHEN v2.4b18.14... Please Wait</h1>
-<h1 style="margin-top: 43px; color: #ff0000; font-size: 22px;">Console Flashé Par NABIL GAMES 0776245011 AIN TEMOUCHENT</h1>
+<h1 id=msgs style="font-size: 30px;margin-top: 77px;margin-bottom: 455px;">Loading GoldHEN v2.4b18.14... Please Wait</h1>
+<h1 style="margin-top: 43px;">Special Thanks to:<a href="https://twitter.com/_AlAzif" style="color: #f31414;margin-left: 10px;margin-right: 10px;">@_AlAzif</a>ChendoChap<a href="https://x.com/Kameleonre_" style="color: #f31414;margin-left: 10px;margin-right: 10px;">@Kameleonre_</a>SiSTR0 Abc ...</h1>
+<script>
+</script>
 </body>
 </html>
