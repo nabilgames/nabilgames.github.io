@@ -19,12 +19,12 @@ html, body {
 }
 .bg-logo {
     position: fixed;
-    top: 50%;
+    top: 44%;
     left: 50%;
     transform: translate(-50%, -50%);
     font-size: 130px;
     font-weight: 900;
-    color: rgba(255, 255, 255, 0.04);
+    color: rgba(255, 255, 255, 0.06);
     letter-spacing: 8px;
     white-space: nowrap;
     pointer-events: none;
@@ -48,13 +48,13 @@ html, body {
 <div class="bg-logo">NABIL GAMES</div>
 <div class="content">
     <div style="width: 100%;">
-        <h1 style="font-size: 42px; font-weight: bold; margin: 0 0 15px 0; text-shadow: 2px 2px 8px #000000;">FLASH ET INSTALLATION DE JEUX VIDEO NABIL GAMES</h1>
+        <h1 style="font-size: 40px; font-weight: bold; line-height: 1.3; margin: 0 0 15px 0; text-shadow: 2px 2px 8px #000000;">FLASH ET INSTALLATION DE JEUX VIDEO<br>NABIL GAMES</h1>
         <hr style="border: 1px solid rgba(255,255,255,0.25); width: 85%; margin: 0 auto;">
     </div>
 
-    <h1 id="msgs" style="font-size: 38px; font-weight: bold; color: #00e5ff; margin: 0; text-shadow: 2px 2px 8px #000000;">Loading GoldHEN v2.4b18.14... Please Wait</h1>
+    <h1 id="msgs" style="font-size: 38px; font-weight: bold; color: #00e5ff; margin-top: 145px; margin-bottom: 0; text-shadow: 2px 2px 8px #000000;">Loading GoldHEN v2.4b18.14... Please Wait</h1>
 
-    <h1 style="font-size: 36px; font-weight: bold; color: #ff1e1e; margin: 0; text-shadow: 2px 2px 8px #000000;">Console Flashé Par NABIL GAMES 0776245011 AIN TEMOUCHENT</h1>
+    <h1 style="font-size: 36px; font-weight: bold; line-height: 1.3; color: #ff1e1e; margin: 0; text-shadow: 2px 2px 8px #000000;">Console Flashé Par NABIL GAMES 0776245011<br>AIN TEMOUCHENT</h1>
 </div>
 
 <script>
@@ -108,7 +108,6 @@ if (!isPS4) {
     }
 }
 
-// Remplacement automatique du message final sans modifier wobkot/main.js
 document.addEventListener("DOMContentLoaded", function () {
     var cible = document.getElementById("msgs");
     var observateur = new MutationObserver(function () {
