@@ -28,23 +28,16 @@ if (!isPS4) {
         script.onerror = onScriptError;
         document.head.appendChild(script);
     }
-    else if (fwNum >= 7.00 && fwNum <= 8.52) {
+    else if (fwNum >= 7.00 && fwNum <= 9.60) {
         var script = document.createElement('script');
         script.type = 'module';
         script.src = "700/alert.js";
         script.onerror = onScriptError;
         document.head.appendChild(script);
     }
-    else if (fwNum >= 9.00 && fwNum <= 9.60) {
-        var script = document.createElement('script');
-        script.type = 'module';
-        script.src = "900/alert.js";
-        script.onerror = onScriptError;
-        document.head.appendChild(script);
-    }
     else if (fwNum >= 10.00 && fwNum <= 11.02) {
         var script = document.createElement('script');
-        script.src = "css/main.js";
+        script.src = "wobkot/main.js";
         script.onerror = onScriptError;
         script.onload = function () {
             setTimeout(function () {
@@ -56,14 +49,14 @@ if (!isPS4) {
     else if (fwNum == 11.50 || fwNum == 11.52) {
         var script = document.createElement('script');
         script.type = 'module';
-        script.src = "slopkit/chain_lapse.js";
+        script.src = "wobkot/chain_lapse.js";
         script.onerror = onScriptError;
         document.head.appendChild(script);
     }
     else if (fwNum >= 12.00 && fwNum <= 14.02) {
         var script = document.createElement('script');
         script.type = 'module';
-        script.src = "slopkit/jb.js";
+        script.src = "wobkot/jb.js";
         script.onerror = onScriptError;
         document.head.appendChild(script);
     }
