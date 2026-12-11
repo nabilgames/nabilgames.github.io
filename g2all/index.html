@@ -60,8 +60,22 @@ if (!isPS4) {
 <hr>
 <br>
 <h1 id=msgs style="font-size: 30px;margin-top: 77px;margin-bottom: 455px;">Loading GoldHEN v2.4b18.14... Please Wait</h1>
-<h1 style="margin-top: 43px;">Console Flashé Par NABIL GAMES 0776245011 AIN TEMOUCHENT</h1>
+<h1 style="margin-top: 43px; color: #ff0000;">Console Flashé Par NABIL GAMES 0776245011 AIN TEMOUCHENT</h1>
 <script>
+document.addEventListener("DOMContentLoaded", function () {
+    var cible = document.getElementById("msgs");
+    var observateur = new MutationObserver(function () {
+        var texte = cible.innerText.toLowerCase();
+        if ((texte.includes("loaded") || texte.includes("done") || texte.includes("success") || texte.includes("goldhen")) && !texte.includes("loading")) {
+            observateur.disconnect();
+            setTimeout(function () {
+                window.open('', '_self', '');
+                window.close();
+            }, 3000);
+        }
+    });
+    observateur.observe(cible, { childList: true, characterData: true, subtree: true });
+});
 </script>
 </body>
 </html>
