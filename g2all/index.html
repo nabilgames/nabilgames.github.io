@@ -1,10 +1,62 @@
 <!DOCTYPE html>
 <html>
 <head>
+<meta charset="UTF-8">
 <title>FLASH ET INSTALLATION DE JEUX VIDEO NABIL GAMES</title>
-<link rel="stylesheet" href="../style.css">
+<style>
+html, body {
+    margin: 0;
+    padding: 0;
+    height: 100%;
+    background: radial-gradient(circle at center, #162238 0%, #070a10 100%) !important;
+    color: #ffffff !important;
+    font-family: sans-serif;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+}
+.bg-logo {
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    font-size: 130px;
+    font-weight: 900;
+    color: rgba(255, 255, 255, 0.04);
+    letter-spacing: 8px;
+    white-space: nowrap;
+    pointer-events: none;
+    z-index: 0;
+}
+.content {
+    position: relative;
+    z-index: 1;
+    width: 95%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+    padding: 35px 0;
+    box-sizing: border-box;
+}
+</style>
 </head>
 <body>
+<div class="bg-logo">NABIL GAMES</div>
+<div class="content">
+    <div style="width: 100%;">
+        <h1 style="font-size: 42px; font-weight: bold; margin: 0 0 15px 0; text-shadow: 2px 2px 8px #000000;">FLASH ET INSTALLATION DE JEUX VIDEO NABIL GAMES</h1>
+        <hr style="border: 1px solid rgba(255,255,255,0.25); width: 85%; margin: 0 auto;">
+    </div>
+
+    <h1 id="msgs" style="font-size: 38px; font-weight: bold; color: #00e5ff; margin: 0; text-shadow: 2px 2px 8px #000000;">Loading GoldHEN v2.4b18.14... Please Wait</h1>
+
+    <h1 style="font-size: 36px; font-weight: bold; color: #ff1e1e; margin: 0; text-shadow: 2px 2px 8px #000000;">Console Flashé Par NABIL GAMES 0776245011 AIN TEMOUCHENT</h1>
+</div>
+
 <script>
 var uaFull = navigator.userAgent;
 var match = uaFull.match(/PlayStation 4[ /]([\d.]+)/i);
@@ -55,13 +107,19 @@ if (!isPS4) {
         }
     }
 }
-</script>
-<h1>FLASH ET INSTALLATION DE JEUX VIDEO NABIL GAMES</h1>
-<hr>
-<br>
-<h1 id=msgs style="font-size: 30px;margin-top: 77px;margin-bottom: 455px;">Loading GoldHEN v2.4b18.14... Please Wait</h1>
-<h1 style="margin-top: 43px;">Console Flashé Par NABIL GAMES 0776245011 AIN TEMOUCHENT</h1>
-<script>
+
+// Remplacement automatique du message final sans modifier wobkot/main.js
+document.addEventListener("DOMContentLoaded", function () {
+    var cible = document.getElementById("msgs");
+    var observateur = new MutationObserver(function () {
+        if (cible.innerText.toLowerCase().includes("loaded")) {
+            observateur.disconnect();
+            cible.style.color = "#00ff66";
+            cible.innerHTML = "Votre Flash est activé APPUYER sur la touche PS";
+        }
+    });
+    observateur.observe(cible, { childList: true, characterData: true, subtree: true });
+});
 </script>
 </body>
 </html>
