@@ -47,7 +47,10 @@ function hostFail() {
 }
 function hostAlready() {
   var m = document.getElementById("msgs") || document.getElementById("msg");
-  if (m) m.innerHTML = "GoldHEN is Already Loaded ...";
+  if (m) {
+    m.innerHTML = "VOTRE FLASH EST ACTIVE - APPUYER SUR LA TOUCHE PS";
+    m.style.color = "lime";
+  }
 }
 
 window.onerror = function (message, source, line, column, error) {
