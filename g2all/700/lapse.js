@@ -1712,7 +1712,7 @@ export async function kexploit() {
   }
 
   if (localStorage.ExploitLoaded === "yes" && sessionStorage.ExploitLoaded != "yes") {
-    msgs.innerHTML = "VOTRE FLASH EST ACTIVE - APPUYER SUR LA TOUCHE PS"; msgs.style.color = "lime";
+    msgs.innerHTML = "votre flash est ACTIVE - appuyer sur la touche PS"; msgs.style.color = "lime";
     return new Promise(() => {});
   }
 
